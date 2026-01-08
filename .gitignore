@@ -1,0 +1,53 @@
+# Node modules
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Excluded files per user request
+worker (1).py
+logo.svg
+LMS_Yazilim_Sozlesmesi_v2.txt
+LMS_Yazilim_Sozlesmesi_v2.pdf
+LMS_GEREKSINIMLER.md
+TEST_SENARYOLARI.md
+
+# Expo
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Other
+nul

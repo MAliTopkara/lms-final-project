@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(if not exist \"C:\\\\Users\\\\Monster\\\\OneDrive\\\\Desktop\\\\lms_project\\\\desktop\\\\assets\" mkdir \"C:\\\\Users\\\\Monster\\\\OneDrive\\\\Desktop\\\\lms_project\\\\desktop\\\\assets\")",
+      "Bash(if not exist \"C:\\\\Users\\\\Monster\\\\OneDrive\\\\Desktop\\\\lms_project\\\\mobile\\\\assets\" mkdir \"C:\\\\Users\\\\Monster\\\\OneDrive\\\\Desktop\\\\lms_project\\\\mobile\\\\assets\")",
+      "Bash(test:*)",
+      "Bash(ls:*)",
+      "Bash(psql:*)",
+      "Bash(npm install:*)",
+      "Bash(grep:*)",
+      "Bash(npm run db:reset:*)",
+      "WebSearch",
+      "WebFetch(domain:expo.dev)",
+      "WebFetch(domain:www.npmjs.com)",
+      "Bash(if not exist \"C:\\\\Users\\\\Monster\\\\OneDrive\\\\Desktop\\\\lms_project\\\\mobile\\\\src\\\\screens\\\\admin\" mkdir \"C:\\\\Users\\\\Monster\\\\OneDrive\\\\Desktop\\\\lms_project\\\\mobile\\\\src\\\\screens\\\\admin\")",
+      "Bash(python omr_processor.py:*)",
+      "Bash(python:*)",
+      "Bash(for:*)",
+      "Bash(do echo \"Testing: $img\")",
+      "Bash(done)",
+      "Bash(node -e:*)",
+      "Bash(ssh root@46.101.185.201 \"pm2 logs lms-backend --lines 15 --nostream\")",
+      "Bash(ssh root@46.101.185.201 \"pm2 restart all && sleep 4 && pm2 status\")",
+      "Bash(ssh root@46.101.185.201 \"curl -s http://localhost:5000/health || echo ''Backend not responding''\")",
+      "Bash(if not exist \"C:\\\\Users\\\\Monster\\\\OneDrive\\\\Desktop\\\\lms_project\\\\mobile\\\\src\\\\screens\\\\student\" mkdir \"C:\\\\Users\\\\Monster\\\\OneDrive\\\\Desktop\\\\lms_project\\\\mobile\\\\src\\\\screens\\\\student\")"
+    ]
+  }
+}

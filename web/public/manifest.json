@@ -1,0 +1,27 @@
+{
+    "name": "LMS - Learning Management System",
+    "short_name": "LMS",
+    "description": "Modern Learning Management System - Öğrenme Yönetim Sistemi",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#3b82f6",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "lang": "tr",
+    "icons": [
+        {
+            "src": "/icons/logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ],
+    "categories": [
+        "education",
+        "productivity"
+    ],
+    "screenshots": [],
+    "prefer_related_applications": false,
+    "related_applications": []
+}

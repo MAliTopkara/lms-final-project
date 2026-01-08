@@ -1,0 +1,13 @@
+appId: com.lms.desktop
+productName: LMS Desktop
+directories:
+  output: dist
+files:
+  - "**/*"
+  - "!dist/*"
+win:
+  target: nsis
+mac:
+  target: dmg
+linux:
+  target: AppImage

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS Optik Form - 25 Soru</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 10mm;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 10pt;
+            background: white;
+            color: black;
+        }
+
+        .page {
+            width: 190mm;
+            height: 277mm;
+            margin: 0 auto;
+            padding: 5mm;
+            position: relative;
+            border: 1px solid #ccc;
+        }
+
+        /* Corner markers for alignment */
+        .corner-marker {
+            position: absolute;
+            width: 8mm;
+            height: 8mm;
+            background: black;
+        }
+
+        .corner-tl {
+            top: 5mm;
+            left: 5mm;
+        }
+
+        .corner-tr {
+            top: 5mm;
+            right: 5mm;
+        }
+
+        .corner-bl {
+            bottom: 5mm;
+            left: 5mm;
+        }
+
+        .corner-br {
+            bottom: 5mm;
+            right: 5mm;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 5mm;
+            padding-top: 12mm;
+        }
+
+        .header h1 {
+            font-size: 16pt;
+            margin-bottom: 3mm;
+        }
+
+        .student-info {
+            display: flex;
+            gap: 10mm;
+            margin-bottom: 5mm;
+            padding: 3mm;
+            border: 1px solid #333;
+        }
+
+        .info-field {
+            flex: 1;
+        }
+
+        .info-field label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 2mm;
+        }
+
+        .info-field .line {
+            border-bottom: 1px solid #333;
+            height: 6mm;
+        }
+
+        .instructions {
+            font-size: 8pt;
+            margin-bottom: 5mm;
+            padding: 2mm;
+            background: #f5f5f5;
+            border: 1px solid #ddd;
+        }
+
+        .answer-section {
+            display: flex;
+            gap: 5mm;
+        }
+
+        .answer-column {
+            flex: 1;
+        }
+
+        .answer-row {
+            display: flex;
+            align-items: center;
+            height: 7mm;
+            border-bottom: 1px dotted #ddd;
+        }
+
+        .question-number {
+            width: 8mm;
+            font-weight: bold;
+            font-size: 9pt;
+            text-align: right;
+            padding-right: 2mm;
+        }
+
+        .options {
+            display: flex;
+            gap: 3mm;
+        }
+
+        .bubble {
+            width: 5mm;
+            height: 5mm;
+            border: 1.5px solid #333;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 7pt;
+            font-weight: bold;
+        }
+
+        .column-header {
+            display: flex;
+            align-items: center;
+            height: 8mm;
+            font-weight: bold;
+            background: #e0e0e0;
+            margin-bottom: 2mm;
+        }
+
+        .column-header .question-number {
+            visibility: hidden;
+        }
+
+        .column-header .bubble {
+            border: none;
+            background: none;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 15mm;
+            left: 5mm;
+            right: 5mm;
+            text-align: center;
+            font-size: 8pt;
+            color: #666;
+        }
+
+        @media print {
+            .page {
+                border: none;
+            }
+
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <!-- Corner markers for OMR alignment -->
+        <div class="corner-marker corner-tl"></div>
+        <div class="corner-marker corner-tr"></div>
+        <div class="corner-marker corner-bl"></div>
+        <div class="corner-marker corner-br"></div>
+
+        <div class="header">
+            <h1>OPTİK CEVAP FORMU</h1>
+            <p>LMS Sınav Sistemi - 25 Soru / 5 Seçenek (A-E)</p>
+        </div>
+
+        <div class="student-info">
+            <div class="info-field">
+                <label>Ad Soyad:</label>
+                <div class="line"></div>
+            </div>
+            <div class="info-field">
+                <label>Öğrenci No:</label>
+                <div class="line"></div>
+            </div>
+            <div class="info-field">
+                <label>Tarih:</label>
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <strong>Talimatlar:</strong> Cevaplarınızı kurşun kalemle tamamen doldurunuz.
+            Yanlış işaretlemeyi silgi ile tamamen siliniz. Her soru için yalnızca bir seçenek işaretleyiniz.
+        </div>
+
+        <div class="answer-section">
+            <div class="answer-column">
+                <div class="column-header">
+                    <span class="question-number">S</span>
+                    <div class="options">
+                        <div class="bubble">A</div>
+                        <div class="bubble">B</div>
+                        <div class="bubble">C</div>
+                        <div class="bubble">D</div>
+                        <div class="bubble">E</div>
+                    </div>
+                </div>
+                <script>
+                    // Questions 1-25 will be generated by the script below
+                </script>
+            </div>
+        </div>
+
+        <div class="footer">
+            LMS Optik Form v1.0 | Bu formu yazdırıp kullanabilirsiniz.
+        </div>
+    </div>
+
+    <script>
+        // Generate questions 1-25
+        const answerColumn = document.querySelector('.answer-column');
+        const header = answerColumn.querySelector('.column-header');
+
+        for (let i = 1; i <= 25; i++) {
+            const row = document.createElement('div');
+            row.className = 'answer-row';
+            row.innerHTML = `
+                <span class="question-number">${i}</span>
+                <div class="options">
+                    <div class="bubble">A</div>
+                    <div class="bubble">B</div>
+                    <div class="bubble">C</div>
+                    <div class="bubble">D</div>
+                    <div class="bubble">E</div>
+                </div>
+            `;
+            answerColumn.appendChild(row);
+        }
+    </script>
+</body>
+
+</html>

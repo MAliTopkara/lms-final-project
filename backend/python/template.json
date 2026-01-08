@@ -1,0 +1,16 @@
+{
+    "key": "lms_omr_default",
+    "config": {
+        "page": {
+            "width": 1700,
+            "height": 2200
+        },
+        "choices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+        ]
+    }
+}
